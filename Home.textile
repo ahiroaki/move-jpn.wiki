@@ -7,3 +7,4 @@ Welcome to the move-jpn wiki!
 ** https://qiita.com/SUZUKI_Masaya/items/1fd9489e631c78e5b007
 ** https://www.hiroom2.com/2016/05/12/ubuntu-16-04-debian-8%E3%81%AEapt%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9#sec-2
 ** "Windows Subsystem for LinuxでプレゼンツールのRabbitを動かす":https://www.clear-code.com/blog/2018/7/27.html
+** "UbuntuでPowerPointドキュメントを作成する":https://qiita.com/Kogia_sima/items/da3f3292abbee0f30782
