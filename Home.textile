@@ -11,3 +11,5 @@ h2. パッケージ管理
 ** "update error":https://askubuntu.com/questions/1288336/os-update-error
 * "src-highlite":https://www.gnu.org/software/src-highlite/
 * "boostライブラリ　ビルド方法":https://boostjp.github.io/howtobuild.html
+git log時の文字化け
+* https://maku77.github.io/git/settings/garbling.html
